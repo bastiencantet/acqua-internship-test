@@ -1,25 +1,20 @@
-import { GeistSans } from 'geist/font/sans';
-import './globals.css';
-import { ReactNode } from 'react';
+import type { Metadata } from "next";
+import "./globals.css";
 
-const defaultUrl = 'http://localhost:3000';
-
-export const metadata = {
-  metadataBase: new URL(defaultUrl),
-  title: 'Acqua Internship Test',
-  description: 'Acqua Internship Test',
+export const metadata: Metadata = {
+  title: "LuxMini — Contrôlez les LED de votre Mac mini",
+  description:
+    "LuxMini est l'app macOS pour allumer, éteindre et piloter les effets lumineux de votre Mac mini en un clic.",
 };
 
-interface Props {
-  children: ReactNode;
-}
-
-export default function RootLayout({ children }: Props) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <html lang="en" className={GeistSans.className}>
-      <body>
-        <main>{children}</main>
-      </body>
+    <html lang="fr">
+      <body className="min-h-screen antialiased">{children}</body>
     </html>
   );
 }

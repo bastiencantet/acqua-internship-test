@@ -2,41 +2,46 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
-  :root {
-    --background: 200 20% 98%;
-    --btn-background: 200 10% 91%;
-    --btn-background-hover: 200 10% 89%;
-    --foreground: 200 50% 3%;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --background: 200 50% 3%;
-      --btn-background: 200 10% 9%;
-      --btn-background-hover: 200 10% 12%;
-      --foreground: 200 20% 96%;
-    }
-  }
+:root {
+  color-scheme: dark;
 }
 
-@layer base {
-  * {
-    @apply border-foreground/20;
-  }
+html,
+body {
+  background: #05070d;
+  color: #e7ecff;
+  -webkit-font-smoothing: antialiased;
 }
 
-.animate-in {
-  animation: animateIn 0.3s ease 0.15s both;
+.glow-orb {
+  background: radial-gradient(
+    closest-side,
+    rgba(120, 80, 255, 0.55),
+    rgba(120, 80, 255, 0) 70%
+  );
+  filter: blur(40px);
 }
 
-@keyframes animateIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.glow-orb.pink {
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 80, 180, 0.5),
+    rgba(255, 80, 180, 0) 70%
+  );
+}
+
+.glow-orb.cyan {
+  background: radial-gradient(
+    closest-side,
+    rgba(80, 220, 255, 0.5),
+    rgba(80, 220, 255, 0) 70%
+  );
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at top, #000 40%, transparent 80%);
 }
