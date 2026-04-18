@@ -8,40 +8,15 @@
 
 html,
 body {
-  background: #05070d;
-  color: #e7ecff;
+  background: #0a0a0a;
+  color: #ededed;
   -webkit-font-smoothing: antialiased;
-}
-
-.glow-orb {
-  background: radial-gradient(
-    closest-side,
-    rgba(120, 80, 255, 0.55),
-    rgba(120, 80, 255, 0) 70%
-  );
-  filter: blur(40px);
-}
-
-.glow-orb.pink {
-  background: radial-gradient(
-    closest-side,
-    rgba(255, 80, 180, 0.5),
-    rgba(255, 80, 180, 0) 70%
-  );
-}
-
-.glow-orb.cyan {
-  background: radial-gradient(
-    closest-side,
-    rgba(80, 220, 255, 0.5),
-    rgba(80, 220, 255, 0) 70%
-  );
 }
 
 .grid-bg {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(ellipse at top, #000 40%, transparent 80%);
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at top, #000 30%, transparent 75%);
 }

@@ -4,31 +4,30 @@ export function Download() {
       id="download"
       className="relative mx-auto max-w-4xl px-6 py-24 text-center"
     >
-      <div className="pointer-events-none absolute inset-x-10 top-10 h-40 glow-orb" />
-      <h2 className="relative z-10 text-4xl font-semibold md:text-5xl">
+      <h2 className="text-4xl font-semibold md:text-5xl">
         Téléchargez LuxMini.
       </h2>
-      <p className="relative z-10 mt-4 text-white/60">
+      <p className="mt-4 text-white/55">
         Gratuit. Universal binary. Signé par Apple Developer ID.
       </p>
 
-      <div className="relative z-10 mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
         <a
           href="#"
-          className="group flex items-center gap-3 rounded-full bg-white px-8 py-4 font-medium text-black transition hover:bg-white/90"
+          className="flex items-center gap-3 rounded-full bg-white px-8 py-4 font-medium text-black transition hover:bg-white/90"
         >
           <AppleIcon />
           <span>Télécharger pour macOS</span>
         </a>
         <a
           href="#"
-          className="rounded-full border border-white/15 px-8 py-4 font-medium text-white/90 transition hover:bg-white/5"
+          className="rounded-full border border-white/15 px-8 py-4 font-medium text-white/85 transition hover:bg-white/[0.04]"
         >
           Voir sur GitHub
         </a>
       </div>
 
-      <p className="relative z-10 mt-5 text-xs text-white/40">
+      <p className="mt-5 text-xs text-white/35">
         macOS 13 Ventura ou ultérieur · Apple Silicon & Intel
       </p>
     </section>
